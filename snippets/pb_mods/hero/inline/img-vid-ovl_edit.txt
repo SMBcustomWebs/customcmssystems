@@ -10,6 +10,6 @@
 			<cms:popup_edit 'ccs_hro_bg_img_grp|ccs_hro_bg_img_msg|ccs_hro_bg_img_row|ccs_hro_bg_img|ccs_hro_bg_alt|ccs_hro_bg_img_opc' link_text='<button class="btn btn-sm btn-light shadow-sm rounded-circle" type="button" aria-label="Edit Background Image" title="Edit Background Image"><i class="fa-regular fa-image"></i></button>' />
 		</cms:if>
 
-		<cms:popup_edit 'ccs_hro_ovrly_clr_opt|ccs_hro_ovrly_opc|ccs_hro_ovrly_clr_cstm_grp|ccs_hro_ovrly_clr_cstm_msg|ccs_hro_ovrly_clr_cstm_grdt_opt_row|ccs_hro_ovrly_clr_grdt_opt|ccs_hro_ovrly_cstm_row|ccs_hro_ovrly_clr_cstm_one|ccs_hro_ovrly_clr_cstm_two|ccs_hro_ovrly_cust_grad_split_opt|ccs_hro_ovrly_clr_cstm_grdt_rvrs_opt' link_text='<button class="btn btn-sm btn-light shadow-sm rounded-circle" type="button" aria-label="Edit Overlay Color" title="Edit Overlay Color"><i class="fa-solid fa-wand-magic-sparkles"></i></button>' />
+		<cms:popup_edit 'ccs_hro_ovrly_clr_opt|ccs_hro_ovrly_opc|ccs_hro_ovrly_clr_cstm_msg|ccs_hro_ovrly_clr_cstm_grdt_opt_row|ccs_hro_ovrly_clr_grdt_opt|ccs_hro_ovrly_cstm_row|ccs_hro_ovrly_clr_cstm_one|ccs_hro_ovrly_clr_cstm_two|ccs_hro_ovrly_cust_grad_split_opt|ccs_hro_ovrly_clr_cstm_grdt_rvrs_opt' hide_fields='ccs_hro_ovrly_clr_cstm_grp' link_text='<button class="btn btn-sm btn-light shadow-sm rounded-circle" type="button" aria-label="Edit Overlay Color" title="Edit Overlay Color"><i class="fa-solid fa-wand-magic-sparkles"></i></button>' />
 	</div>
 </cms:if>
